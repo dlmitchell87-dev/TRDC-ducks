@@ -1,0 +1,17 @@
+{
+  "name": "Twin Rivers Duck Club Outlook",
+  "short_name": "TRDC Ducks",
+  "description": "Daily duck migration outlook, migration alert and river levels for the Cache and Lower White rivers around Brinkley, Arkansas.",
+  "id": "./",
+  "start_url": "./?source=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121613",
+  "theme_color": "#24302f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
