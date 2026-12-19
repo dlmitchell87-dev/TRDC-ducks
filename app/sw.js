@@ -1,6 +1,6 @@
 // Twin Rivers Duck Club app: network first so members always get the morning run,
 // falling back to the last copy when there's no signal in the blind.
-const CACHE = "trdc-v1";
+const CACHE = "trdc-v2";
 const CORE = ["./", "index.html", "manifest.webmanifest", "logo.webp", "flyway.webp", "wma_map.webp",
               "hero-poster.webp", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => {
